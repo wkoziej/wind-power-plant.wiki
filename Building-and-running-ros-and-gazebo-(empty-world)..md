@@ -6,7 +6,7 @@ Download repository into catkin_ws directory, build it and make. Remember about 
 
 `catkin_make install`
 
-`roslaunch wind_power-plant empty_world.launch`
+`roslaunch wind_power_plant empty_world.launch`
 
 You now should see empty world in gazebo simulator
 
