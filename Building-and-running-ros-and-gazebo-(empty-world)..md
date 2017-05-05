@@ -1,5 +1,6 @@
-Download repository into catkin_ws directory, build it and make.
-cd catkin_ws
+Download repository into catkin_ws directory, build it and make. Remember about [configuring env](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
+
+`cd catkin_ws`
 
 `git clone https://github.com/wkoziej/wind-power-plant.git`
 
