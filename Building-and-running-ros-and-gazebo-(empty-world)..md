@@ -7,5 +7,5 @@ cd catkin_ws
 
 `roslaunch wind_power-plant empty_world.launch`
 
-You now shoud see empty world in gazebo simulator
+You now should see empty world in gazebo simulator
 
