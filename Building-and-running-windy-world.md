@@ -1,5 +1,4 @@
-Download repository into catkin_ws directory, build it and make. Remember about [configuring env](http://wiki.ros.org
-/ROS/Tutorials/InstallingandConfiguringROSEnvironment) and about setting environmental variable e.g.:
+Download repository into catkin_ws directory, build it and make. Remember about [configuring env](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) and about setting environmental variable e.g.:
 
 `export GAZEBO_PLUGIN_PATH=${GAZEBO_PLUGIN_PATH}:~/catkin_ws/src/wind-power-plant/src/worlds/build`
 
