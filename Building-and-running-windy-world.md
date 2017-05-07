@@ -13,6 +13,15 @@ Then run following commands
 
 `catkin_make install`
 
+Then you can build gazebo plugin model for wind simulation and visualization
+
+`cd wind-power-plant/src/worlds/build`
+
+`cmake ../`
+
+`make`
+
+And now you can run gazebo and you should see arrow in the world which is yawing slightly
+
 `roslaunch wind_power_plant windy_world.launch`
 
-You now should see world in gazebo simulator
