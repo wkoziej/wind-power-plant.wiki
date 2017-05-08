@@ -1,5 +1,5 @@
 ROS service for retrieving information about gondola direction
-> rosrun wind_power_plant gondola_direction.py
+> rosrun wind_power_plant gondola_direction_server.py
 
 > rosservice call /wind_power_plant/gondola_direction 
 
