@@ -20,7 +20,7 @@ Then you can build gazebo plugin model for wind simulation and visualization
 
 `make`
 
-And now you can run gazebo and you should see arrow in the world which is yawing slightly
+And now you can run gazebo/ros and you should see the world which you pass as argument to roslaunch - see content of src/config direcoru (e.g. windy_world.launch)
 
 `roslaunch wind_power_plant windy_world.launch`
 
