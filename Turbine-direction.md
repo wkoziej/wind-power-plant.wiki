@@ -13,3 +13,24 @@ duration:
   nsecs: 0
 effort: 1.3
 "
+
+To simplify this process more we created turn_gondola service.
+Run this service by command
+
+> rosrun wind_power_plant turn_gondola_server.py  &
+
+and you can change direction by calling
+
+> rosservice call /wind_power_plant/turn_gondola "{yawInRadians: 0.55}" 
+
+Similar yoy can ask about gondola direction
+
+Run server
+
+> rosrun wind_power_plant gondola_direction_server.py
+
+and ask about direction
+
+> rosservice call /wind_power_plant/gondola_direction 
+
+
