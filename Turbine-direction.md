@@ -29,7 +29,7 @@ Run server
 
 > rosrun wind_power_plant gondola_direction_server.py
 
-and ask about direction
+and ask about it
 
 > rosservice call /wind_power_plant/gondola_direction 
 
